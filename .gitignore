@@ -1,0 +1,16 @@
+# Dependencies
+.venv/
+
+# Environment
+.env
+
+# Session data (contains user mapping)
+sessions.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# macOS
+.DS_Store
